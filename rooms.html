@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oaklands Hotel| Rooms</title>
+  <link rel="stylesheet" href="./rooms.css">
+  <script defer src="./rooms.js"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+        <img src="./OAKLANDS SINGLE LOGO.png" alt="The Oaklands Logo" class="logo-img">
+        <span class="logo-text">Oaklands Hotel</span>
+      </a>
+
+      <!-- Links -->
+      <nav class="nav-links">
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./actualpark.html">Park</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./park.html">Diner</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <button class="close-btn" id="close-btn">&times;</button>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./actualpark.html">Park</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+        <li><a href="./park.html">Diner</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-rooms">
+    <div class="hero-slider">
+      <div class="slide active"></div>
+      <div class="slide"></div>
+      <div class="slide"></div>
+    </div>
+    <div class="hero-overlay">
+      <h1 class="fade-up">Our Rooms & Suites</h1>
+      <p class="fade-up">Discover luxury, comfort, and elegance at Oaklands Hotel</p>
+    </div>
+  </section>
+
+
+
+  <!-- Elegant Comfort Section -->
+<section class="rooms-section fade-up">
+  <div class="section-header">
+    <h2>Elegant Comfort, Thoughtfully Designed</h2>
+    <p>Discover our unique rooms, crafted with timeless design, luxurious amenities, and serene surroundings.</p>
+  </div>
+
+  <div class="rooms-grid">
+    <!-- Room 1 -->
+    <div class="room-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="./classic 1.jpg" class="active" alt="Room 1A">
+          <img src="./classic 2.jpg" alt="Room 1B">
+          <img src="./classic 3.jpg" alt="Room 1C">
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="carousel-dots"></div>
+      </div>
+      <div class="room-info">
+        <h3>Classic Suite</h3>
+        <h3 id="roooms">Price: ₦60,000</h3>
+        <p>The Classic Room blends cozy charm with modern essentials, providing a warm, inviting space designed for comfort and relaxation.</p>
+      </div>
+    </div>
+
+    <!-- Room 2 -->
+    <div class="room-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="./superior 1.jpg" class="active" alt="Room 2A">
+          <img src="./superior 2.jpg" alt="Room 2B">
+          <img src="./superior 3.jpg" alt="Room 2C">
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="carousel-dots"></div>
+      </div>
+      <div class="room-info">
+        <h3>Superior Suite</h3>
+        <h3 id="roooms">Price: ₦70,000</h3>
+        <p>Our Superior Room offers a perfect balance of comfort and style, featuring elegant décor, thoughtful amenities, and a serene setting for a truly relaxing stay.</p>
+      </div>
+    </div>
+
+    <!-- Third room (centered) -->
+   <div class="rooms-grid ">
+     <div class="room-card">
+       <div class="carousel">
+        <div class="carousel-images">
+          <img src="./executive 1.jpg" class="active" alt="Room 3A">
+          <img src="./executive 2.jpg" alt="Room 3B">
+          <img src="./executive 3.jpg" alt="Room 3C">
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="carousel-dots"></div>
+       </div>
+      <div class="room-info">
+        <h3>Executive Suite</h3>
+        <h3 id="roooms">Price: ₦80,000</h3>
+        <p>The Executive Suite combines modern elegance with refined comfort, offering generous space, stylish furnishings, and exclusive amenities for both business and leisure.</p>
+      </div>
+    </div>
+   </div>
+
+   <!-- Third room (centered) -->
+   <div class="rooms-grid ">
+    <div class="room-card">
+      <div class="carousel">
+        <div class="carousel-images">
+          <img src="./presidential 1.jpg" class="active" alt="Room 4A">
+          <img src="./presidential 2.jpg" alt="Room 4B">
+          <img src="./presidential 3.jpg" alt="Room 4C">
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="carousel-dots"></div>
+      </div>
+      <div class="room-info">
+        <h3>Presidential Suite</h3>
+        <h3 id="roooms">Price: ₦160,000</h3>
+        <p>Our Presidential Suite redefines luxury with spacious interiors, elegant design, premium amenities, and breathtaking views—crafted for the ultimate comfort and exclusivity.</p>
+      </div>
+    </div>
+   </div>
+  </div>
+
+  
+  <div class="explore-btn-wrapper">
+    <a href="./contact.html" class="explore-btn">Contact Us</a>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<!-- Room Amenities Section -->
+<section class="amenities-section fade-up">
+  <div class="section-header">
+    <h2>Room Amenities</h2>
+    <p>Enjoy thoughtfully curated amenities to make your stay as comfortable and memorable as possible.</p>
+  </div>
+
+  <div class="amenities-grid">
+    <!-- Amenity Card 1 -->
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-wi-fi-100.png" alt="Wi-Fi">
+          <h3>Wi-Fi</h3>
+        </div>
+        <div class="card-back">
+          <p>Stay connected throughout your stay with complimentary high-speed internet access.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity Card 2 -->
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-tv-show-100.png" alt="TV">
+          <h3>TV</h3>
+        </div>
+        <div class="card-back">
+          <p>Relax with premium channels, streaming services, and on-demand entertainment.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity Card 3 -->
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-bed-100.png" alt="Luxury Bedding">
+          <h3>Luxury Bedding</h3>
+        </div>
+        <div class="card-back">
+          <p>Experience restful sleep with plush bedding, premium linens, and cozy comforters.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity Card 4 -->
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-electric-teapot-100.png" alt="Electric Kettle">
+          <h3>Electric Kettle</h3>
+        </div>
+        <div class="card-back">
+          <p>Enjoy the convenience of your own in-room electric kettle — perfect for brewing a fresh cup of tea, coffee, or a soothing late-night drink, anytime you wish, in the comfort of your room.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity Card 5 -->
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-dining-room-100.png" alt="Dining">
+          <h3>Mini Dining</h3>
+        </div>
+        <div class="card-back">
+          <p>Savor delightful meals in our intimate mini dining area, where comfort meets convenience. Perfect for a quick breakfast, a light bite, or a relaxed meal, it offers a cozy setting to enjoy fresh flavors without ever leaving the hotel.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity Card 6 -->
+     
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-sitting-on-chair-100.png" alt="Sitting Area">
+          <h3>Sitting Area</h3>
+        </div>
+        <div class="card-back">
+          <p>Unwind in our inviting sitting area, designed for comfort and relaxation. Whether you’re enjoying a quiet moment with a book, meeting friends, or simply taking in the atmosphere, the cozy seating and welcoming ambiance make it the perfect place to pause and recharge during your stay.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity Card 7 -->
+    <div class="amenity-card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="./icons8-air-100.png" alt="Air Conditioning">
+          <h3>Air Conditioning</h3>
+        </div>
+        <div class="card-back">
+          <p>Enjoy a perfectly cool and refreshing stay with our modern air-conditioned rooms. Whether you’re escaping the summer heat or seeking year-round comfort, our climate-controlled spaces ensure you can relax, sleep, and unwind in total comfort throughout your visit.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer Section -->
+<!-- Footer Section -->
+<footer class="footer fade-up" id="footer">
+  <div class="footer-container">
+    <!-- Logo / Hotel Name -->
+    <div class="footer-logo">
+      <a href="index.html">
+        <img src="./Oaklands hotel logo.png" alt="The Oaklands Logo" class="footer-logo-img">
+      </a>
+      <p>A serene escape into nature and comfort.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./actualpark.html">Park</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+        <li><a href="./park.html">Diner</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h3>Contact Info</h3>
+      <p><strong>Phone:</strong>+2348099909931, +2348099909936, +2347072407067</p>
+      <p><strong>Address:</strong>No 2 ebeano tunnel crossing road, near Elim plaza, Enugu.</p>
+    </div>
+    <!-- Social Icons -->
+      <div class="social-icons">
+        <a href="https://www.instagram.com/oaklandshotelenugu?igsh=Y3oza3QwMjNvcnVn" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@oaklandshotelenugu?_t=ZS-907u8UJw4ck&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.facebook.com/share/1BQUM7C4XR/" target="_blank"><i class="fab fa-facebook"></i></a>
+      </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
